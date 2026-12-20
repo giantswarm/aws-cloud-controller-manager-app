@@ -6,7 +6,7 @@ require (
 	github.com/giantswarm/apptest-framework/v5 v5.4.6
 	github.com/giantswarm/clustertest/v5 v5.6.8
 	github.com/onsi/ginkgo/v2 v2.39.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.1
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	sigs.k8s.io/controller-runtime v0.25.3
